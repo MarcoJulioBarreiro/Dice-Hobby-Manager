@@ -4,8 +4,8 @@ import re
 # =========================================================
 # CONFIGURAÇÃO DO BANCO DE DADOS (WINDOWS)
 # =========================================================
-ARQUIVO_40K = r"C:\Users\mauba\Documents\Projetos\Senac\Projetos_marco\Dice-Hobby-Manager.dev\Dice-Hobby-Manager.dev\data\modelos_40k.txt"
-ARQUIVO_CATALOGO = r"C:\Users\mauba\Documents\Projetos\Senac\Projetos_marco\Dice-Hobby-Manager.dev\Dice-Hobby-Manager.dev\data\catalogo.txt"
+ARQUIVO_40K = r""
+ARQUIVO_CATALOGO = r""
 
 # =========================================================
 # FUNÇÃO PARA LER O ARQUIVO DE CATÁLOGO EXTERNO
